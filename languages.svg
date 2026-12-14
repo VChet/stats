@@ -92,7 +92,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #3178c6;width: 26.736%;" class="progress-item"></span><span style="background-color: #41b883;width: 22.169%;" class="progress-item"></span><span style="background-color: #663399;width: 15.748%;" class="progress-item"></span><span style="background-color: #083fa1;width: 12.785%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 8.713%;" class="progress-item"></span><span style="background-color: #e34c26;width: 5.689%;" class="progress-item"></span><span style="background-color: #292929;width: 2.445%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.393%;" class="progress-item"></span><span style="background-color: #ff3e00;width: 2.142%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 1.181%;" class="progress-item"></span>
+<span style="background-color: #3178c6;width: 27.163%;" class="progress-item"></span><span style="background-color: #41b883;width: 22.150%;" class="progress-item"></span><span style="background-color: #663399;width: 15.621%;" class="progress-item"></span><span style="background-color: #083fa1;width: 12.682%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 8.643%;" class="progress-item"></span><span style="background-color: #e34c26;width: 5.647%;" class="progress-item"></span><span style="background-color: #292929;width: 2.425%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.373%;" class="progress-item"></span><span style="background-color: #ff3e00;width: 2.124%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 1.172%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -105,7 +105,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">TypeScript</span>
-    <span class="percent">26.74%</span>
+    <span class="percent">27.16%</span>
 </li>
 
 
@@ -115,7 +115,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">Vue</span>
-    <span class="percent">22.17%</span>
+    <span class="percent">22.15%</span>
 </li>
 
 
@@ -125,7 +125,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">CSS</span>
-    <span class="percent">15.75%</span>
+    <span class="percent">15.62%</span>
 </li>
 
 
@@ -135,7 +135,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">Markdown</span>
-    <span class="percent">12.78%</span>
+    <span class="percent">12.68%</span>
 </li>
 
 
@@ -145,7 +145,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">JavaScript</span>
-    <span class="percent">8.71%</span>
+    <span class="percent">8.64%</span>
 </li>
 
 
@@ -155,7 +155,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">HTML</span>
-    <span class="percent">5.69%</span>
+    <span class="percent">5.65%</span>
 </li>
 
 
@@ -165,7 +165,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">JSON</span>
-    <span class="percent">2.45%</span>
+    <span class="percent">2.43%</span>
 </li>
 
 
@@ -175,7 +175,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">SCSS</span>
-    <span class="percent">2.39%</span>
+    <span class="percent">2.37%</span>
 </li>
 
 
@@ -185,7 +185,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">Svelte</span>
-    <span class="percent">2.14%</span>
+    <span class="percent">2.12%</span>
 </li>
 
 
@@ -195,7 +195,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">C++</span>
-    <span class="percent">1.18%</span>
+    <span class="percent">1.17%</span>
 </li>
 
 
