@@ -92,7 +92,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #3178c6;width: 27.142%;" class="progress-item"></span><span style="background-color: #41b883;width: 22.157%;" class="progress-item"></span><span style="background-color: #663399;width: 15.626%;" class="progress-item"></span><span style="background-color: #083fa1;width: 12.685%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 8.645%;" class="progress-item"></span><span style="background-color: #e34c26;width: 5.648%;" class="progress-item"></span><span style="background-color: #292929;width: 2.426%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.374%;" class="progress-item"></span><span style="background-color: #ff3e00;width: 2.125%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 1.172%;" class="progress-item"></span>
+<span style="background-color: #3178c6;width: 27.088%;" class="progress-item"></span><span style="background-color: #41b883;width: 22.173%;" class="progress-item"></span><span style="background-color: #663399;width: 15.637%;" class="progress-item"></span><span style="background-color: #083fa1;width: 12.694%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 8.652%;" class="progress-item"></span><span style="background-color: #e34c26;width: 5.652%;" class="progress-item"></span><span style="background-color: #292929;width: 2.428%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.376%;" class="progress-item"></span><span style="background-color: #ff3e00;width: 2.127%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 1.173%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -105,7 +105,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">TypeScript</span>
-    <span class="percent">27.14%</span>
+    <span class="percent">27.09%</span>
 </li>
 
 
@@ -115,7 +115,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">Vue</span>
-    <span class="percent">22.16%</span>
+    <span class="percent">22.17%</span>
 </li>
 
 
@@ -125,7 +125,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">CSS</span>
-    <span class="percent">15.63%</span>
+    <span class="percent">15.64%</span>
 </li>
 
 
@@ -135,7 +135,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">Markdown</span>
-    <span class="percent">12.68%</span>
+    <span class="percent">12.69%</span>
 </li>
 
 
@@ -175,7 +175,7 @@ div.ellipsis {
         <circle xmlns="http://www.w3.org/2000/svg" cx="8" cy="9" r="5" />
     </svg>
     <span class="lang">SCSS</span>
-    <span class="percent">2.37%</span>
+    <span class="percent">2.38%</span>
 </li>
 
 
